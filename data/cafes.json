@@ -1,0 +1,42 @@
+[
+  {
+    "name": "River Hug Cafe",
+    "view": "River view",
+    "signature": "โคลด์บริวผสมน้ำผึ้งมะนาว",
+    "seating": "ดาดฟ้ากลางแจ้ง + เปลญวน",
+    "rating": 4.7,
+    "tags": ["River view", "Minimal cafe"]
+  },
+  {
+    "name": "Sunset Drip Studio",
+    "view": "River view",
+    "signature": "ดริปสโลว์บาร์ด้วยเมล็ดอีสาน",
+    "seating": "บาร์ด้านใน + ระเบียง",
+    "rating": 4.6,
+    "tags": ["River view", "Old town style"]
+  },
+  {
+    "name": "Old Town Brew",
+    "view": "Old town",
+    "signature": "ชาไทยอัฟโฟกาโต",
+    "seating": "บูธไม้ภายใน",
+    "rating": 4.4,
+    "tags": ["Old town style"]
+  },
+  {
+    "name": "Minimal Meadow",
+    "view": "Garden",
+    "signature": "เอสเปรสโซยู่ซูโทนิค",
+    "seating": "สนามหญ้ากลางแจ้ง + บีนแบ็ก",
+    "rating": 4.5,
+    "tags": ["Minimal cafe"]
+  },
+  {
+    "name": "Laos Horizon Cafe",
+    "view": "River view",
+    "signature": "ลาเต้มะพร้าวแม่น้ำโขง",
+    "seating": "เพอร์โกลากลางแจ้ง",
+    "rating": 4.3,
+    "tags": ["River view", "Old town style"]
+  }
+]
