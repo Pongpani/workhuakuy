@@ -92,12 +92,47 @@ const HomePage = {
           <p class="muted" style="color:#f8f5ef;">
             สัมผัสลมโขง เดินชมวัด สวนประติมากรรม ถนนคนเดิน และคาเฟ่คัดสรรที่รายล้อมแสงเย็นสีทองของหนองคาย
           </p>
-          <router-link class="btn" to="/map" style="margin-top:12px;">เปิดแผนที่สำรวจ</router-link>
+          <div class="badge-strip" style="margin: 12px 0 6px;">
+            <span class="chip">เลย์เอาต์ปรับตามมือถือ</span>
+            <span class="chip">สไตล์มินิมอล โทนทอง</span>
+            <span class="chip">ข้อมูลออฟไลน์ พร้อมออกเดินทาง</span>
+          </div>
+          <div style="display:flex; gap:12px; flex-wrap:wrap; align-items:center;">
+            <router-link class="btn" to="/map" style="margin-top:12px;">เปิดแผนที่สำรวจ</router-link>
+            <span class="pill" style="background: rgba(255,255,255,0.18); color:#fff;">Leaflet · Vue 3</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" data-aos="fade-up" data-aos-delay="60" style="margin-bottom: 24px; margin-top:-32px;">
+        <div class="card glow" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px,1fr)); gap:18px; align-items:center;">
+          <div>
+            <p class="pill">ภาพรวมวันนี้</p>
+            <h3 style="margin:6px 0 4px;">ดีไซน์รีสอร์ตที่พร้อมใช้งาน</h3>
+            <p class="muted">UI ที่เรียบหรูและโฟกัสการใช้งานจริง ทั้งแผนที่ ฟิลเตอร์ และข้อมูลทิปส์ถ่ายภาพแบบครบชุด</p>
+          </div>
+          <div class="info-grid">
+            <div class="card" style="box-shadow:none; border:1px solid rgba(198,166,103,0.25);">
+              <div class="pill">UX</div>
+              <h4 style="margin:4px 0;">เส้นทาง 1-วัน</h4>
+              <p class="muted" style="margin:0;">เดิน-ล่อง-จิบครบ ภายในระยะ 15 นาทีรอบเมือง</p>
+            </div>
+            <div class="card" style="box-shadow:none; border:1px solid rgba(198,166,103,0.25);">
+              <div class="pill">UI</div>
+              <h4 style="margin:4px 0;">ทิศทางอบอุ่น</h4>
+              <p class="muted" style="margin:0;">สีทองนุ่ม พื้นขาวครีม พร้อมเงาเบาๆ แบบรีสอร์ต</p>
+            </div>
+            <div class="card" style="box-shadow:none; border:1px solid rgba(198,166,103,0.25);">
+              <div class="pill">เดินทาง</div>
+              <h4 style="margin:4px 0;">โหมดเร็ว</h4>
+              <p class="muted" style="margin:0;">ปุ่มเน้น ป้ายหมวดชัด และลิงก์แผนที่พร้อมใช้</p>
+            </div>
+          </div>
         </div>
       </section>
 
       <section class="section" data-aos="fade-up" data-aos-delay="100">
-        <div class="card" style="display:grid; grid-template-columns:1fr 1fr; gap:16px; align-items:center;">
+        <div class="card" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:16px; align-items:center;">
           <div>
             <h2 style="margin:0 0 6px;">สภาพอากาศวันนี้</h2>
             <p class="muted" style="margin:0 0 12px;">ข้อมูลจำลองจาก getMockWeather() สามารถเชื่อมต่อ API จริงได้ง่ายๆ</p>
@@ -207,6 +242,18 @@ const MapPage = {
         </nav>
       </header>
       <section class="section" style="margin-top:16px;">
+        <div class="card glow" style="margin-bottom:14px; display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; align-items:center;">
+          <div>
+            <p class="pill">Map-first UX</p>
+            <h3 style="margin:6px 0 4px;">เลือกหมวดแล้วดูพินทันที</h3>
+            <p class="muted" style="margin:0;">ตัวกรองและลิสต์ด้านข้างซิงค์กับแผนที่ Leaflet โดยไม่ต้องโหลดใหม่</p>
+          </div>
+          <div class="badge-strip">
+            <span class="chip">จุดชมวิวพระอาทิตย์ตก</span>
+            <span class="chip">ตลาดท้องถิ่น</span>
+            <span class="chip">คาเฟ่วิวโขง</span>
+          </div>
+        </div>
         <div class="pill-filter">
           <button :class="{active: filter==='All'}" @click="filter='All'">ทั้งหมด</button>
           <button :class="{active: filter==='Temple'}" @click="filter='Temple'">วัด</button>
@@ -312,9 +359,22 @@ const PlaceDetail = {
         <div class="card">
           <h3 style="margin-top:0;">รายละเอียด</h3>
           <p class="muted">{{ place.description }}</p>
-          <p class="muted"><strong>ตำแหน่ง:</strong> {{ place.location }}</p>
-          <p class="muted"><strong>ทริคถ่ายภาพ:</strong> {{ place.photo_tips }}</p>
-          <div class="pill-filter">
+          <div class="soft-divider"></div>
+          <div class="info-grid">
+            <div class="card" style="box-shadow:none; border:1px solid rgba(0,0,0,0.04);">
+              <div class="pill">เวลา</div>
+              <p class="muted" style="margin:6px 0 0;">ช่วงที่เหมาะ: {{ place.best_time }}</p>
+            </div>
+            <div class="card" style="box-shadow:none; border:1px solid rgba(0,0,0,0.04);">
+              <div class="pill">แผนที่</div>
+              <p class="muted" style="margin:6px 0 0;">ตำแหน่ง: {{ place.location }}</p>
+            </div>
+            <div class="card" style="box-shadow:none; border:1px solid rgba(0,0,0,0.04);">
+              <div class="pill">ถ่ายภาพ</div>
+              <p class="muted" style="margin:6px 0 0;">ทริค: {{ place.photo_tips }}</p>
+            </div>
+          </div>
+          <div class="pill-filter" style="margin-top:12px;">
             <span class="pill" v-for="tag in place.tags" :key="tag">{{ tag }}</span>
           </div>
         </div>
@@ -388,6 +448,11 @@ const FoodsPage = {
       </header>
 
       <section class="section">
+        <div class="card glow" style="margin-bottom:14px;">
+          <p class="pill">Taste-first UI</p>
+          <h3 style="margin:6px 0 4px;">คัดเมนูต้องลอง พร้อมฟิลเตอร์ราคา</h3>
+          <p class="muted" style="margin:0;">เลือกแบบเร่งด่วนได้ทั้งประเภทและช่วงราคา เหมาะสำหรับสายชิมที่อยากได้คำตอบเร็ว</p>
+        </div>
         <div style="display:flex; gap:12px; flex-wrap:wrap; align-items:center; margin-bottom:12px;">
           <h2 style="margin:0;">เมนูท้องถิ่น</h2>
           <div class="pill-filter">
@@ -440,6 +505,11 @@ const FestivalsPage = {
       </header>
 
       <section class="section">
+        <div class="card glow" style="margin-bottom:14px;">
+          <p class="pill">Culture Layer</p>
+          <h3 style="margin:6px 0 4px;">ไทม์ไลน์เรียงเดือน ดูไฮไลต์รวดเร็ว</h3>
+          <p class="muted" style="margin:0;">รวมอีเวนต์สำคัญของหนองคาย พร้อมจุดชมสวยและบรรยากาศที่ควรไปสัมผัส</p>
+        </div>
         <h2 style="margin-top:0;">เทศกาลและช่วงเวลาพิเศษ</h2>
         <div class="timeline">
           <div class="card" v-for="f in festivals" :key="f.name">
@@ -486,6 +556,11 @@ const CafesPage = {
       </header>
 
       <section class="section">
+        <div class="card glow" style="margin-bottom:14px;">
+          <p class="pill">Coffee & Calm</p>
+          <h3 style="margin:6px 0 4px;">ฟิลเตอร์ตามบรรยากาศที่อยากได้</h3>
+          <p class="muted" style="margin:0;">เลือกวิวแม่น้ำ คาเฟ่มินิมอล หรือสไตล์เมืองเก่า แล้วดูตัวเลือกที่เข้ากับทริปทันที</p>
+        </div>
         <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;">
           <h2 style="margin:0;">คาเฟ่ บรรยากาศริมโขง</h2>
           <div class="pill-filter">
