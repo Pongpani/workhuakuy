@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>Nongkhai Ultimate SPA</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+<style>
+body { margin:0; font-family: 'Prompt', sans-serif; background:#fafafa; }
+header { padding:15px; background:#ffffffcc; backdrop-filter:blur(10px); position:fixed; top:0; left:0; right:0; z-index:999; display:flex; gap:15px; }
+a { text-decoration:none; color:#333; }
+#app { padding-top:70px; }
+.parallax {
+  height:300px;
+  background-attachment: fixed;
+  background-size: cover;
+  background-position:center;
+  filter:brightness(0.7);
+  border-radius:0 0 20px 20px;
+}
+.gallery img{
+  width:100%; border-radius:10px; margin-bottom:10px;
+}
+.place-card{background:#fff;padding:10px;border-radius:10px;margin:10px;cursor:pointer;box-shadow:0 2px 6px #0001;}
+</style>
+</head>
+<body>
+<header>
+  <router-link to="/home">Home</router-link>
+  <router-link to="/map">Map</router-link>
+  <router-link to="/places/1">Place Detail</router-link>
+</header>
+
+<div id="app">
+  <router-view></router-view>
+</div>
+
+<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+<script src="https://unpkg.com/vue-router@4"></script>
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
