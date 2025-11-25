@@ -1,0 +1,178 @@
+[
+  {
+    "id": "wat-pho-chai",
+    "name": "วัดโพธิ์ชัย (Wat Pho Chai)",
+    "category": "Temple",
+    "lat": 17.8787,
+    "lng": 102.7426,
+    "location": "ใจกลางเมืองหนองคาย ใกล้ศาลหลักเมือง",
+    "best_time": "07:00 - 09:00 แสงอ่อน",
+    "snippet": "วัดคู่บ้านคู่เมือง ประดิษฐานหลวงพ่อพระใส โดดเด่นด้วยปลียอดทองและจิตรกรรมใหม่",
+    "description": "วัดโพธิ์ชัยเป็นวัดสำคัญของชาวหนองคาย ภายในเป็นที่ประดิษฐานหลวงพ่อพระใส พระพุทธรูปศักดิ์สิทธิ์ที่คนท้องถิ่นเคารพ ปลียอดสีทองและจิตรกรรมฝาผนังที่บูรณะใหม่ยิ่งสวยเมื่อแสงเช้าแตะลง",
+    "photo_tips": "ถ่ายศาลาการเปรียญจากสระบัวช่วงพระอาทิตย์ขึ้น แต่งกายสุภาพและระวังเสียงภายในวัด",
+    "tags": ["heritage", "calm", "city center"],
+    "hero_image": "assets/wat-pho-chai-hero.jpg",
+    "gallery": [
+      "assets/wat-pho-chai-1.jpg",
+      "assets/wat-pho-chai-2.jpg",
+      "assets/wat-pho-chai-3.jpg",
+      "assets/wat-pho-chai-4.jpg",
+      "assets/wat-pho-chai-5.jpg",
+      "assets/wat-pho-chai-6.jpg"
+    ]
+  },
+  {
+    "id": "sala-keoku",
+    "name": "ศาลาแก้วกู่ (Sala Keoku)",
+    "category": "Sculpture Park",
+    "lat": 17.8744,
+    "lng": 102.7866,
+    "location": "ฝั่งตะวันออกของเมือง ใกล้ด่านสะพานมิตรภาพ",
+    "best_time": "09:00 - 11:00 แสงด้าน",
+    "snippet": "สวนประติมากรรมขนาดใหญ่ของครูบาบุญเหลือ ผสมผสานพุทธ ฮินดู และตำนานท้องถิ่น",
+    "description": "ศาลาแก้วกู่เต็มไปด้วยประติมากรรมคอนกรีตรูปพญานาค พระพุทธรูป และเรื่องเล่าพื้นบ้าน เส้นทางเดินสงบใต้ร่มไม้พาไปพบมุมถ่ายรูปหลากหลาย",
+    "photo_tips": "ใช้เลนส์กว้างบริเวณซุ้มพญานาคขนาดใหญ่ ช่วงพระอาทิตย์ตกจากระเบียงบนให้เงา silhouette สวย",
+    "tags": ["art", "folklore", "park"],
+    "hero_image": "assets/sala-keoku-hero.jpg",
+    "gallery": [
+      "assets/sala-keoku-1.jpg",
+      "assets/sala-keoku-2.jpg",
+      "assets/sala-keoku-3.jpg",
+      "assets/sala-keoku-4.jpg",
+      "assets/sala-keoku-5.jpg",
+      "assets/sala-keoku-6.jpg"
+    ]
+  },
+  {
+    "id": "tha-sadet-market",
+    "name": "ตลาดท่าเสด็จ",
+    "category": "Market",
+    "lat": 17.8815,
+    "lng": 102.7448,
+    "location": "อาคารตลาดริมน้ำโค้งแม่น้ำโขง",
+    "best_time": "10:00 - 16:00 คนคึกคัก",
+    "snippet": "ตลาดอินโดจีนริมแม่น้ำ มีผ้าพื้นเมือง ขนมลาว และระเบียงชมวิว",
+    "description": "ตลาดท่าเสด็จทอดยาวตามโค้งแม่น้ำโขง เต็มไปด้วยร้านผ้า ผลไม้อบแห้ง กาแฟเวียดนาม ระเบียงไม้ด้านหลังรับลมแม่น้ำและมองเห็นเรือข้ามฟาก",
+    "photo_tips": "ใช้เลนส์ 35mm เก็บสีสันแผงเครื่องเทศ เดินออกระเบียงหลังเพื่อถ่ายพาโนรามาแม่น้ำ",
+    "tags": ["shopping", "riverside", "street food"],
+    "hero_image": "assets/tha-sadet-hero.jpg",
+    "gallery": [
+      "assets/tha-sadet-1.jpg",
+      "assets/tha-sadet-2.jpg",
+      "assets/tha-sadet-3.jpg",
+      "assets/tha-sadet-4.jpg",
+      "assets/tha-sadet-5.jpg",
+      "assets/tha-sadet-6.jpg"
+    ]
+  },
+  {
+    "id": "mekong-sunset-promenade",
+    "name": "ลานเดินเล่นริมโขงยามเย็น",
+    "category": "Viewpoint",
+    "lat": 17.8872,
+    "lng": 102.7489,
+    "location": "ทางเดินริมแม่น้ำใกล้ศาลากลางและเสาหลักเมือง",
+    "best_time": "17:00 - 19:00 แสงทอง",
+    "snippet": "ทางเดินริมโขงเรียงต้นปาล์ม มองเห็นพระอาทิตย์ตกและคาเฟ่ริมน้ำ",
+    "description": "ช่วงเย็นลมโขงพัดสบาย ผู้คนปั่นจักรยานและวิ่งออกกำลัง มีร้านไก่ย่างและเครื่องดื่มเย็นบนดาดฟ้าไม้ที่หันหน้าไปทางฝั่งลาว",
+    "photo_tips": "ถ่ายเงาคนเดินและจักรยานเป็น silhouette กับฉากพระอาทิตย์ตก ใช้ขาตั้งช่วง blue hour เพื่อเก็บเงาสะท้อน",
+    "tags": ["sunset", "river", "slow walk"],
+    "hero_image": "assets/mekong-promenade-hero.jpg",
+    "gallery": [
+      "assets/mekong-promenade-1.jpg",
+      "assets/mekong-promenade-2.jpg",
+      "assets/mekong-promenade-3.jpg",
+      "assets/mekong-promenade-4.jpg",
+      "assets/mekong-promenade-5.jpg",
+      "assets/mekong-promenade-6.jpg"
+    ]
+  },
+  {
+    "id": "nongkhai-walking-street",
+    "name": "ถนนคนเดินหนองคาย",
+    "category": "Night Market",
+    "lat": 17.8799,
+    "lng": 102.7405,
+    "location": "ย่านตึกเก่าใกล้ริมแม่น้ำ",
+    "best_time": "19:00 - 21:00 คึกคัก",
+    "snippet": "ถนนคนเดินสุดสัปดาห์ มีดนตรีอะคูสติก งานคราฟต์ และของกินอีสาน",
+    "description": "เฉพาะคืนเสาร์-อาทิตย์ ร้านค้าบ้านตึกเก่าจะเปิดเป็นโซนดนตรีสด ร้านกาแฟดริป รถเข็นงานฝีมือ โคมไฟนุ่มๆ ทำให้ถนนเรืองแสง ผู้คนจับกลุ่มรับลมริมน้ำ",
+    "photo_tips": "เปิดรูรับแสงกว้างเพื่อให้โบเก้จากโคมไฟสวย เดินไปชิมข้าวเหนียวมะม่วงพร้อมรับลมโขง",
+    "tags": ["night", "music", "craft"],
+    "hero_image": "assets/walking-street-hero.jpg",
+    "gallery": [
+      "assets/walking-street-1.jpg",
+      "assets/walking-street-2.jpg",
+      "assets/walking-street-3.jpg",
+      "assets/walking-street-4.jpg",
+      "assets/walking-street-5.jpg",
+      "assets/walking-street-6.jpg"
+    ]
+  },
+  {
+    "id": "skywalk-phra-that-lao",
+    "name": "สกายวอล์กวัดพระธาตุหล้าหนอง",
+    "category": "Viewpoint",
+    "lat": 17.9525,
+    "lng": 102.742,
+    "location": "สกายวอล์กกระจกช่วงเหนือเมือง",
+    "best_time": "16:00 - 18:00 เห็นโค้งน้ำชัด",
+    "snippet": "สกายวอล์กกระจกเห็นวิวโค้งแม่น้ำและภูเขาฝั่งลาวแบบพาโนรามา",
+    "description": "ทางเดินกระจกยื่นออกจากหน้าผาให้ความรู้สึกลอยอยู่เหนือโค้งแม่น้ำ ลมเย็นและเสียงระฆังวัดดังเบาๆ อยู่รอบตัว",
+    "photo_tips": "ใช้ฟิลเตอร์โพลาไรซ์ลดแสงสะท้อนบนกระจก หากบินโดรนต้องขออนุญาตพื้นที่",
+    "tags": ["panorama", "glass skywalk", "northern route"],
+    "hero_image": "assets/skywalk-hero.jpg",
+    "gallery": [
+      "assets/skywalk-1.jpg",
+      "assets/skywalk-2.jpg",
+      "assets/skywalk-3.jpg",
+      "assets/skywalk-4.jpg",
+      "assets/skywalk-5.jpg",
+      "assets/skywalk-6.jpg"
+    ]
+  },
+  {
+    "id": "river-hug-cafe",
+    "name": "River Hug Cafe",
+    "category": "Cafe",
+    "lat": 17.8841,
+    "lng": 102.7462,
+    "location": "ตรอกเล็กๆ ริมแม่น้ำโขง",
+    "best_time": "15:00 - 17:00 จิบเย็นๆ ใต้ร่มไม้",
+    "snippet": "คาเฟ่มินิมอลติดริมน้ำ มีชิงช้า ร่มไม้ และโทนิกกาแฟ",
+    "description": "River Hug Cafe ชงเมล็ดคั่วพิเศษ พร้อมดาดฟ้าลมโขงพัดตลอดเวลา เปลญวนและเก้าอี้หวายหันหน้าออกสู่แม่น้ำและวิวลาว",
+    "photo_tips": "ถ่ายบาร์จากด้านข้างให้ได้โทนไม้สวย ช่วงพระอาทิตย์ตกแสงลอดต้นไม้ลงมาที่ดาดฟ้า",
+    "tags": ["cafe", "river view", "sunset"],
+    "hero_image": "assets/river-hug-hero.jpg",
+    "gallery": [
+      "assets/river-hug-1.jpg",
+      "assets/river-hug-2.jpg",
+      "assets/river-hug-3.jpg",
+      "assets/river-hug-4.jpg",
+      "assets/river-hug-5.jpg",
+      "assets/river-hug-6.jpg"
+    ]
+  },
+  {
+    "id": "ban-nakham-viewdeck",
+    "name": "จุดชมวิวบ้านนาขาม",
+    "category": "Riverside",
+    "lat": 17.925,
+    "lng": 102.735,
+    "location": "ระเบียงไม้ไผ่เหนือเมืองเล็กน้อย",
+    "best_time": "17:00 แสงทองสะท้อนน้ำ",
+    "snippet": "ระเบียงไม้ไผ่เรียบง่าย มองเรือหาปลาพร้อมฟ้าเปิดกว้าง",
+    "description": "ชุมชนเล็กริมโขง มีชานไม้ไผ่ยื่นลงไปเหนือสายน้ำ บรรยากาศเงียบสงบ ชาวบ้านทอดแหและน้ำไหลเอื่อยยามเย็น",
+    "photo_tips": "ใช้เลนส์ 50mm เพื่อเก็บโค้งน้ำแบบกระชับ เคารพพื้นที่ทำงานของชาวประมง",
+    "tags": ["rural", "sunset", "quiet"],
+    "hero_image": "assets/ban-nakham-hero.jpg",
+    "gallery": [
+      "assets/ban-nakham-1.jpg",
+      "assets/ban-nakham-2.jpg",
+      "assets/ban-nakham-3.jpg",
+      "assets/ban-nakham-4.jpg",
+      "assets/ban-nakham-5.jpg",
+      "assets/ban-nakham-6.jpg"
+    ]
+  }
+]

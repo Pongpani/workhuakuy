@@ -1,44 +1,324 @@
-
 <!DOCTYPE html>
-<html lang="th">
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Nongkhai Ultimate SPA</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
-<style>
-body { margin:0; font-family: 'Prompt', sans-serif; background:#fafafa; }
-header { padding:15px; background:#ffffffcc; backdrop-filter:blur(10px); position:fixed; top:0; left:0; right:0; z-index:999; display:flex; gap:15px; }
-a { text-decoration:none; color:#333; }
-#app { padding-top:70px; }
-.parallax {
-  height:300px;
-  background-attachment: fixed;
-  background-size: cover;
-  background-position:center;
-  filter:brightness(0.7);
-  border-radius:0 0 20px 20px;
-}
-.gallery img{
-  width:100%; border-radius:10px; margin-bottom:10px;
-}
-.place-card{background:#fff;padding:10px;border-radius:10px;margin:10px;cursor:pointer;box-shadow:0 2px 6px #0001;}
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nongkhai Ultimate Travel</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <style>
+    :root {
+      --bg: #f8f7f4;
+      --card: #ffffff;
+      --text: #1e1b16;
+      --muted: #6f655b;
+      --accent: #c6a667;
+      --accent-strong: #9b7b3b;
+      --shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+      --radius: 18px;
+      --gold-gradient: linear-gradient(135deg, #d4c0a1, #b9975b);
+      font-family: "Helvetica Neue", "Segoe UI", system-ui, -apple-system, sans-serif;
+      color: var(--text);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+      border-radius: var(--radius);
+    }
+
+    header.navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      backdrop-filter: blur(16px);
+      background: rgba(255, 255, 255, 0.8);
+      border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand {
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      color: var(--accent-strong);
+    }
+
+    nav a {
+      margin-left: 14px;
+      padding: 8px 12px;
+      border-radius: 12px;
+      transition: 0.2s ease;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    nav a.router-link-exact-active {
+      background: var(--gold-gradient);
+      color: #fff;
+      box-shadow: var(--shadow);
+    }
+
+    .app-shell {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 16px;
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      border-radius: calc(var(--radius) * 1.2);
+      box-shadow: var(--shadow);
+      height: 68vh;
+      display: flex;
+      align-items: center;
+      color: #fff;
+    }
+
+    .parallax {
+      position: absolute;
+      inset: 0;
+      background-size: cover;
+      background-position: center;
+      will-change: transform;
+      transition: transform 0.4s ease-out;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      padding: 32px;
+      max-width: 540px;
+      background: rgba(0, 0, 0, 0.3);
+      border-radius: var(--radius);
+      backdrop-filter: blur(6px);
+    }
+
+    .section {
+      margin: 48px 0;
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(0, 0, 0, 0.04);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 6px 12px;
+      background: rgba(198, 166, 103, 0.12);
+      border-radius: 999px;
+      font-size: 12px;
+      letter-spacing: 0.3px;
+      color: var(--accent-strong);
+      font-weight: 700;
+    }
+
+    .muted {
+      color: var(--muted);
+    }
+
+    .btn {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      padding: 10px 14px;
+      border-radius: 12px;
+      background: var(--gold-gradient);
+      color: #fff;
+      font-weight: 700;
+      box-shadow: var(--shadow);
+      border: none;
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.2s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+    }
+
+    .pill-filter {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 12px 0;
+    }
+
+    .pill-filter button {
+      background: #f0ece6;
+      border: none;
+      padding: 8px 12px;
+      border-radius: 999px;
+      color: var(--muted);
+      cursor: pointer;
+      transition: 0.2s ease;
+    }
+
+    .pill-filter button.active {
+      background: var(--gold-gradient);
+      color: #fff;
+      box-shadow: var(--shadow);
+    }
+
+    .map-shell {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    .map-panel {
+      background: var(--card);
+      padding: 16px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+
+    #map, #mini-map {
+      width: 100%;
+      height: 70vh;
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+
+    .detail-hero {
+      position: relative;
+      height: 320px;
+      border-radius: calc(var(--radius) * 1.3);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      margin-bottom: 24px;
+    }
+
+    .detail-hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.05));
+    }
+
+    .detail-hero .title {
+      position: absolute;
+      bottom: 24px;
+      left: 24px;
+      z-index: 2;
+      color: #fff;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+    }
+
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.8);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 2000;
+    }
+
+    .lightbox img {
+      max-height: 90vh;
+      width: auto;
+    }
+
+    .close-btn {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      color: #fff;
+      border-radius: 50%;
+      width: 44px;
+      height: 44px;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+    }
+
+    .timeline {
+      display: grid;
+      gap: 16px;
+      border-left: 2px solid rgba(0, 0, 0, 0.08);
+      padding-left: 16px;
+    }
+
+    .timeline .card {
+      position: relative;
+    }
+
+    .timeline .card::before {
+      content: "";
+      position: absolute;
+      left: -25px;
+      top: 16px;
+      width: 12px;
+      height: 12px;
+      background: var(--gold-gradient);
+      border-radius: 50%;
+      box-shadow: 0 0 0 6px #f3ede1;
+    }
+
+    footer {
+      margin: 48px 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    @media (min-width: 960px) {
+      .map-shell {
+        grid-template-columns: 1.2fr 0.8fr;
+        align-items: start;
+      }
+      #map {
+        height: 75vh;
+      }
+    }
+  </style>
 </head>
 <body>
-<header>
-  <router-link to="/home">Home</router-link>
-  <router-link to="/map">Map</router-link>
-  <router-link to="/places/1">Place Detail</router-link>
-</header>
+  <div id="app"></div>
 
-<div id="app">
-  <router-view></router-view>
-</div>
-
-<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
-<script src="https://unpkg.com/vue-router@4"></script>
-<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
-<script src="app.js"></script>
+  <script src="https://unpkg.com/vue@3.4.38/dist/vue.global.prod.js"></script>
+  <script src="https://unpkg.com/vue-router@4.3.0/dist/vue-router.global.prod.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>
